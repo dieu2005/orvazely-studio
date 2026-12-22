@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEXORA INNOVATION</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#080e20;color:white}
+header{text-align:center;padding:45px 20px;background:linear-gradient(135deg,#172554,#581c87)}
+h1{font-size:36px;color:#67e8f9}
+main{padding:20px;max-width:900px;margin:auto}
+article{background:#172238;padding:20px;margin:15px 0;border-radius:16px}
+button{background:#22d3ee;color:#080e20;border:0;padding:14px 20px;border-radius:10px;font-weight:bold;cursor:pointer}
+input,textarea{box-sizing:border-box;width:100%;padding:12px;margin:10px 0;border-radius:8px}
+footer{text-align:center;padding:25px;color:#a5b4fc}
+</style>
+</head>
+<body>
+<header>
+<h1>NEXORA INNOVATION</h1>
+<p>Imaginer. Innover. Transformer.</p>
+</header>
+<main>
+<h2>Nos services créatifs</h2>
+<article>
+<h3>Création de logos</h3>
+<p>Créez une identité visuelle pour votre entreprise.</p>
+</article>
+<article>
+<h3>Affiches publicitaires</h3>
+<p>Valorisez vos produits et vos activités.</p>
+</article>
+<article>
+<h3>Assistant de rédaction</h3>
+<input id="nom" placeholder="Nom de votre entreprise">
+<button onclick="generer()">Générer un slogan</button>
+<p id="resultat"></p>
+</article>
+<article>
+<h3>Commander un service</h3>
+<p>Décrivez votre projet pour partager votre demande.</p>
+<textarea id="projet" placeholder="Votre projet"></textarea>
+<button onclick="commander()">Partager sur WhatsApp</button>
+</article>
+</main>
+<footer>© NEXORA INNOVATION — RDC</footer>
+<script>
+function generer(){
+ const nom=document.getElementById('nom').value.trim();
+ document.getElementById('resultat').textContent=
+ nom ? nom+" : l'innovation au service de vos ambitions." : "Entrez un nom.";
+}
+function commander(){
+ const projet=document.getElementById('projet').value;
+ window.open("https://wa.me/?text="+encodeURIComponent(
+ "Bonjour, je souhaite commander un service NEXORA INNOVATION : "+projet
+ ),"_blank");
+}
+</script>
+</body>
+</html>
