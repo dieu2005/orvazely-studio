@@ -3,59 +3,115 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ORVAZELY-studio</title>
+<title>ORVAZELY STUDIO</title>
 <style>
-body{margin:0;font-family:Arial,sans-serif;background:#080e20;color:white}
-header{text-align:center;padding:45px 20px;background:linear-gradient(135deg,#172554,#581c87)}
-h1{font-size:36px;color:#67e8f9}
-main{padding:20px;max-width:900px;margin:auto}
-article{background:#172238;padding:20px;margin:15px 0;border-radius:16px}
-button{background:#22d3ee;color:#080e20;border:0;padding:14px 20px;border-radius:10px;font-weight:bold;cursor:pointer}
-input,textarea{box-sizing:border-box;width:100%;padding:12px;margin:10px 0;border-radius:8px}
-footer{text-align:center;padding:25px;color:#a5b4fc}
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#090909;
+color:#fff;
+}
+header{
+padding:22px;
+text-align:center;
+border-bottom:1px solid #b89446;
+}
+.logo{
+color:#e5c47b;
+font-size:24px;
+font-weight:bold;
+letter-spacing:4px;
+}
+.hero{
+text-align:center;
+padding:75px 20px;
+background:linear-gradient(135deg,#20190e,#090909);
+}
+h1{
+font-size:clamp(36px,8vw,75px);
+color:#e5c47b;
+margin:15px 0;
+}
+p{line-height:1.6;color:#ddd}
+.tag{
+color:#e5c47b;
+letter-spacing:3px;
+font-size:13px;
+}
+.btn{
+display:inline-block;
+background:#e5c47b;
+color:#111;
+padding:15px 25px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+margin-top:15px;
+}
+main{
+max-width:1000px;
+margin:auto;
+padding:35px 20px;
+}
+h2{color:#e5c47b}
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:18px;
+}
+article{
+background:#171717;
+border:1px solid #69552d;
+padding:24px;
+border-radius:18px;
+}
+article h3{color:#e5c47b}
+footer{
+text-align:center;
+padding:25px;
+border-top:1px solid #69552d;
+color:#aaa;
+}
 </style>
 </head>
 <body>
 <header>
-<h1>overeely-studio</h1>
-<p>Imaginer. Innover. Transformer.</p>
+<div class="logo">ORVAZELY STUDIO</div>
 </header>
-<main>
-<h2>Nos services créatifs</h2>
+
+<section class="hero">
+<div class="tag">INNOVATION • CRÉATIVITÉ • IA</div>
+<h1>ORVAZELY STUDIO</h1>
+<p>Donnez vie à vos idées grâce à la créativité
+et à l'intelligence artificielle.</p>
+<a class="btn" href="#services">Découvrir nos services</a>
+</section>
+
+<main id="services">
+<h2>Nos services</h2>
+<div class="services">
 <article>
-<h3>Création de logos</h3>
-<p>Créez une identité visuelle pour votre entreprise.</p>
+<h3>Intelligence artificielle</h3>
+<p>Création de contenus et assistance numérique.</p>
 </article>
 <article>
-<h3>Affiches publicitaires</h3>
-<p>Valorisez vos produits et vos activités.</p>
+<h3>Design créatif</h3>
+<p>Affiches, logos et identité visuelle.</p>
 </article>
 <article>
-<h3>Assistant de rédaction</h3>
-<input id="nom" placeholder="Nom de votre entreprise">
-<button onclick="generer()">Générer un slogan</button>
-<p id="resultat"></p>
+<h3>Sites internet</h3>
+<p>Création de sites modernes et professionnels.</p>
 </article>
 <article>
-<h3>Commander un service</h3>
-<p>Décrivez votre projet pour partager votre demande.</p>
-<textarea id="projet" placeholder="Votre projet"></textarea>
-<button onclick="commander()">Partager sur WhatsApp</button>
+<h3>Marketing digital</h3>
+<p>Accompagnement de votre présence en ligne.</p>
 </article>
+</div>
 </main>
-<footer>© OVERZELY STUDIO — RDC</footer>
-<script>
-function generer(){
- const nom=document.getElementById('nom').value.trim();
- document.getElementById('resultat').textContent=
- nom ? nom+" : l'innovation au service de vos ambitions." : "Entrez un nom.";
-}
-function commander(){
- const projet=document.getElementById('projet').value;
- window.open("https://wa.me/?text="+encodeURIComponent(
- "Bonjour, je souhaite commander un service OVEAZELY STUDIO : "+projet
- ),"_blank");
-}
-</script>
+
+<footer>
+© ORVAZELY STUDIO — RDC
+</footer>
 </body>
 </html>
