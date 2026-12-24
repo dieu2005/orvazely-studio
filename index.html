@@ -113,5 +113,37 @@ et à l'intelligence artificielle.</p>
 <footer>
 © ORVAZELY STUDIO — RDC
 </footer>
-</body>
+</body> <section style="padding:25px;max-width:800px;margin:auto">
+<h2 style="color:#e5c47b">Générateur de publicités</h2>
+
+<input id="produit" placeholder="Nom du produit"
+style="width:100%;padding:12px;margin:10px 0">
+
+<textarea id="details" placeholder="Description du produit"
+style="width:100%;padding:12px;min-height:90px"></textarea>
+
+<button onclick="generer()"
+style="background:#e5c47b;color:black;padding:15px;border:0;border-radius:10px;width:100%;font-weight:bold">
+Générer une publicité
+</button>
+
+<p id="resultat" style="white-space:pre-wrap"></p>
+</section>
+
+<script>
+function generer(){
+const p=document.getElementById("produit").value.trim();
+const d=document.getElementById("details").value.trim();
+
+if(!p){
+document.getElementById("resultat").textContent=
+"Entre le nom du produit.";
+return;
+}
+
+document.getElementById("resultat").textContent=
+"Découvrez "+p+" !\n\n"+d+
+"\n\nCommandez dès maintenant !";
+}
+</script>
 </html>
